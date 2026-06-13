@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./App.css";
 import Home from "./Pages/Home";
-import Auth from "./pages/Auth";
+import Auth from "./Pages/Auth";
 import Checkout from "./Pages/Checkout";
 import { Route, Routes } from "react-router-dom";
 import Navbar from "./Components/Navbar";
